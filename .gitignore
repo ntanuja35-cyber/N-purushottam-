@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.collab-uploads/
+data/admin-auth.json
+data/friends-fun.json
+data/love-relationships.json
+

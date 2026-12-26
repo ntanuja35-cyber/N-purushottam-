@@ -1,0 +1,11 @@
+{
+  "name": "Remix StudyBlueprint",
+  "description": "Plan, organize, and visualize your perfect study environment with intuitive design tools tailored for academic success.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
